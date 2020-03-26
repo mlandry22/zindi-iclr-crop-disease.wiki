@@ -19,4 +19,4 @@ Model | Use | Final CV | Leaderboard | Notes
 25a | | 0.292218 |
 25b | | 0.291832 |
 25c | | 0.296901 | | 60/10 resnet 152
-25d | |  | | 80/10 resnet 152
+25d | | 0.205947 | 0.28502 | 80/10 resnet 152
