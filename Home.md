@@ -1,8 +1,8 @@
 FastAI Models
-
 Model | Use | Final CV | Leaderboard | Train | Notes
 --- | --- | --- | ---- | --- | ---
-26e |  |  |  |  | 1%cv 65/5 dense201
+26f |  |  |  |  | 1%cv 75/5 dense201
+26e |  | 0.25333 | 0.28878 | 0.411 | 1%cv 65/5 dense201
 26d | x | 0.027806 | 0.26277 | 0.415 | 1%cv 70/5 dense201
 26c | x | 0.146438 | 0.24963 | 0.413 | 1%cv 70/5 dense201
 26b | | 0.234968 | 0.31309 | 0.426 | 40/10 dense201
