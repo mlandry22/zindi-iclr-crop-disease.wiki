@@ -1,7 +1,7 @@
 FastAI Models
 
 Model | Use | Final CV | Leaderboard | Train | Notes
---- | --- | --- | ---- | ---
+--- | --- | --- | ---- | --- | ---
 23d | | 0.288661 | 0.2993
 23e | | 0.296604 | | 
 23f | Y | 0.2496 | 0.2731 | 0.391 | 50/10 mixup dense201
