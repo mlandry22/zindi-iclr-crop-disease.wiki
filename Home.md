@@ -1,5 +1,5 @@
 FastAI Models
-Model | Use | Final CV | Leaderboard | Train | Notes
+Model | Use | Final CV | Public | Train | Notes
 --- | --- | --- | ---- | --- | ---
 27e | |  |  |  | 70/1 dense161 mix 1%cv
 27d | | 0.200732 | 0.31061 | 0.446 | 65/1 dense161 mix
