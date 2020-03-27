@@ -1,7 +1,8 @@
 FastAI Models
 Model | Use | Final CV | Leaderboard | Train | Notes
 --- | --- | --- | ---- | --- | ---
-27b | |  |  |  | 45/1 dense161 mix
+27c | |  |  |  | 55/1 dense161 mix
+27b | | 0.357577 |  | 0.451 | 45/1 dense161 mix
 27a | x | 0.201604 | 0.275923 | 0.434 | 60/1 dense161 mix
 26i |     | 0.23163 | 0.305746 | 0.435 | 70/10 dense161 mix
 26h |     | 0.23612 |      | 0.10371 | 60/10 dense161 nomix
