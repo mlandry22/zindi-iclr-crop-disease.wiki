@@ -1,7 +1,8 @@
 FastAI Models
 Model | Use | Final CV | Leaderboard | Train | Notes
 --- | --- | --- | ---- | --- | ---
-26h |     |     |      |     | 60/10 dense161 nomix
+26i |     | 0.23612 |      | 0.10371 | 70/10 dense161 mix
+26h |     | 0.23612 |      | 0.10371 | 60/10 dense161 nomix
 26g | | 0.446400 | | 0.534 | 300/10 squeeze
 26f | x | 0.04062 | 0.27974 | 0.421 | 1%cv 75/5 res152
 26e |  | 0.25333 | 0.28878 | 0.411 | 1%cv 65/5 res152
