@@ -1,7 +1,8 @@
 FastAI Models
 NB | Wt | Final CV | Pub. LB | Train | Notes
 --- | --- | --- | ---- | --- | ---
-27e | |  |  |  | 70/1 dense161 mix 1%cv
+27f |  |  |  |  | 45/10 dense201 1%cv
+27e | | 0.146628 | 0.293242 | 0.443 | 70/1 dense161 mix 1%cv
 27d | | 0.200732 | 0.31061 | 0.446 | 65/1 dense161 mix
 27c | | 0.138391 | 0.296608 | 0.427 | 55/1 dense161 mix
 27b | | 0.357577 |  | 0.451 | 45/1 dense161 mix
