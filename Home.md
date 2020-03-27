@@ -1,6 +1,7 @@
 FastAI Models
 Model | Use | Final CV | Leaderboard | Train | Notes
 --- | --- | --- | ---- | --- | ---
+26g | | 0.446400 | | 0.534 | 300/10 squeeze
 26f | x | 0.04062 | 0.27974 | 0.421 | 1%cv 75/5 dense201
 26e |  | 0.25333 | 0.28878 | 0.411 | 1%cv 65/5 dense201
 26d | x | 0.027806 | 0.26277 | 0.415 | 1%cv 70/5 dense201
