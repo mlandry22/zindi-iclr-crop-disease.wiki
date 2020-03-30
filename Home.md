@@ -37,3 +37,7 @@ NB | Wt | Final CV | Pub. LB | Priv LB | Train | Notes
 23f | 5 | 0.2496 | **0.27308** | 0.251795 | 0.391 | 50/10 mixup dense201
 23e | | 0.296604 | | | 0.396 | 50/10 z0.75-1 mix d201
 23d | | 0.288661 | 0.29930 | 0.277285 | 0.407 | 40/10 z0.75-1 mix d201
+
+Here are the actual models themselves. densenet201 is much more compact than the resnet152, at about 230MB versus 690MB, zipping to 200MB and 635MB respectively.
+
+![](https://user-images.githubusercontent.com/2976822/77950311-ea97e600-728d-11ea-8e73-da29718d314e.png)
