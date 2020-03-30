@@ -41,3 +41,9 @@ NB | Wt | Final CV | Pub. LB | Priv LB | Train | Notes
 Here are the actual models themselves. densenet201 is much more compact than the resnet152, at about 230MB versus 690MB, zipping to 200MB and 635MB respectively.
 
 ![](https://user-images.githubusercontent.com/2976822/77950311-ea97e600-728d-11ea-8e73-da29718d314e.png)
+
+All in all, you can see that those that trained on nearly the full data set (99%, those marked as 1% CV) are fairly reliable. And I'd venture a guess that any straight-up ensembling of a collection of fully-trained densenet201 and resnet152 models would still get fairly close.
+The actual weights used are certainly skewed toward the best on the public LB, but the difference between a more even weighting scheme and that produced the final model was actually fairly insignificant. There was only one place different from a model that gave simple 5,4,3,2,1 style weights to my top 8 submissions compared to the final submission that was more drastically favoring the top 4.
+And the final performance is clearly improved by the blend: a difference of about 0.02 from the final blend to the best submission.
+
+So, not setting a seed is a big problem (see main README). However, just running the listed 1% models with any seed and balanced weights would likely produce something fairly close: I'd guess still within the top 20.
